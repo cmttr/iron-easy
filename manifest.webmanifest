@@ -1,0 +1,17 @@
+{
+  "name": "IRON / EASY – Kettlebell",
+  "short_name": "IRON / EASY",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101713",
+  "theme_color": "#111916",
+  "description": "Dein persönlicher Kettlebell-Trainingsbegleiter für Einsteiger.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
