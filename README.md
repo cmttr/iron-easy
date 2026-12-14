@@ -26,3 +26,7 @@ In `app.js` das Array `exercises` ergänzen. Jede Übung braucht mindestens `id`
 - Timer läuft als Intervall während die App geöffnet ist. Bei Browser-/Geräteunterbrechung kann die Zeitmessung pausieren; Bildschirm während des Trainings möglichst aktiv lassen.
 - Kein Video wurde erfunden oder eingebettet. Übungsdetails enthalten Textanleitungen, häufige Fehler und Sicherheits-Hinweise.
 - Die App ist kein Ersatz für medizinische Beratung oder eine persönliche Technikschulung.
+
+
+## Übungsillustrationen
+Die 15 Übungsillustrationen liegen im Ordner `images/`. Beim Veröffentlichen müssen der Ordner `images` und alle darin enthaltenen JPG-Dateien mit hochgeladen werden. Die Illustrationen werden zusammen mit der App offline zwischengespeichert.
